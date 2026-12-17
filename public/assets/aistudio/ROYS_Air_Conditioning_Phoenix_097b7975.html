@@ -1,0 +1,839 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="ROYS Air Conditioning & Heating in Phoenix, AZ. Rated 5.0 from 83 Google reviews. Open 24 hours. Call or text 602-807-0317.">
+<link rel="icon" href="data:,">
+<title>ROYS Air Conditioning &amp; Heating — Phoenix, AZ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --night:#16130f; --night2:#1e1a14; --panel:#241e16; --line:rgba(232,220,200,.16);
+  --sand:#e8dcc8; --sand80:rgba(232,220,200,.8); --sand60:rgba(232,220,200,.6);
+  --copper:#d98e4a; --copper2:#b96f2e; --ink:#1a140d;
+  --paper:#efe6d4; --paper2:#e6dac2;
+  --radius:18px; --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--night);color:var(--sand);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16px;line-height:1.55;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+h1,h2,h3,.cond{font-family:Oswald,"Arial Narrow",Impact,sans-serif;text-transform:uppercase;letter-spacing:.01em;line-height:1.02;margin:0;font-weight:600}
+a{color:inherit}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--copper);outline-offset:3px;border-radius:6px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+section{padding:72px 0}
+section[id]{scroll-margin-top:76px}
+input,select,textarea{scroll-margin-top:96px}
+.sec-head{max-width:720px;margin-bottom:36px}
+.sec-head h2{font-size:clamp(2rem,5vw,3.2rem)}
+.sec-head p{color:var(--sand80);margin:14px 0 0;font-size:1.05rem}
+.arc-rule{width:64px;height:32px;border:3px solid var(--copper);border-bottom:0;border-radius:64px 64px 0 0;margin-bottom:18px}
+
+/* concept bar */
+.concept{background:var(--copper);color:var(--ink);font-size:.85rem;font-weight:600}
+.concept .wrap{display:flex;align-items:center;gap:12px;padding-top:8px;padding-bottom:8px}
+.concept p{margin:0;flex:1}
+.concept button{background:transparent;border:0;color:var(--ink);width:36px;height:36px;font-size:1.15rem;line-height:1;border-radius:8px;flex:none}
+.concept[hidden]{display:none}
+
+/* header */
+header{position:sticky;top:0;z-index:40;background:rgba(22,19,15,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-in{display:flex;align-items:center;gap:16px;min-height:64px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo-mark{width:42px;height:42px;flex:none}
+.logo-text{line-height:1}
+.logo-text b{font-family:Oswald,"Arial Narrow",sans-serif;font-size:1.55rem;letter-spacing:.06em;display:block}
+.logo-text span{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--sand60)}
+nav{margin-left:auto;display:flex;gap:26px}
+nav a{text-decoration:none;font-weight:600;font-size:.95rem;color:var(--sand80);padding:10px 2px}
+nav a:hover{color:var(--sand)}
+.header-call{margin-left:auto;display:flex;align-items:center;gap:10px}
+nav + .header-call{margin-left:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 24px;border-radius:999px;border:1px solid transparent;font-weight:700;text-decoration:none;font-size:1rem;transition:background .2s,transform .2s}
+.btn-copper{background:var(--copper);color:var(--ink)}
+.btn-copper:hover{background:#e69d5c}
+.btn-ghost{background:transparent;color:var(--sand);border-color:rgba(232,220,200,.4)}
+.btn-ghost:hover{border-color:var(--sand)}
+.btn svg{width:20px;height:20px;flex:none}
+.header-call .btn{min-height:46px;padding:10px 20px}
+.copy-btn{display:inline-flex;align-items:center;gap:6px;background:transparent;border:1px solid rgba(232,220,200,.35);color:var(--sand80);border-radius:999px;min-height:44px;padding:8px 16px;font-weight:600;font-size:.88rem}
+.copy-btn:hover{color:var(--sand);border-color:var(--sand)}
+.copy-btn svg{width:15px;height:15px}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:56px 0 0;background:radial-gradient(900px 480px at 85% -10%,rgba(217,142,74,.22),transparent 60%),var(--night)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;margin-bottom:22px;font-weight:600;font-size:.95rem}
+.rating{display:inline-flex;align-items:center;gap:8px}
+.stars{color:var(--copper);letter-spacing:2px;font-size:1rem}
+.open24{display:inline-flex;align-items:center;gap:8px;color:var(--sand)}
+.open24 .dot{width:9px;height:9px;border-radius:50%;background:#7fc97f;flex:none}
+.hero-meta .place{color:var(--sand60)}
+h1{font-size:clamp(2.9rem,8.5vw,5.6rem);font-weight:700}
+h1 .copper{color:var(--copper)}
+.hero-sub{color:var(--sand80);font-size:1.13rem;max-width:34rem;margin:22px 0 30px}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.hero-note{color:var(--sand60);font-size:.9rem;margin-top:16px}
+.hero-art{position:relative}
+.hero-art svg{width:100%;height:auto;display:block}
+.hero-badge{position:absolute;left:18px;bottom:18px;background:rgba(22,19,15,.88);border:1px solid var(--line);border-radius:14px;padding:12px 16px;display:flex;gap:14px;align-items:center}
+.hero-badge .big{font-family:Oswald,sans-serif;font-size:2rem;line-height:1;color:var(--copper)}
+.hero-badge small{color:var(--sand80);line-height:1.3;display:block;font-size:.8rem}
+
+/* trust strip */
+.trust{border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:56px;background:var(--night2)}
+.trust-in{display:grid;grid-template-columns:repeat(4,1fr)}
+.trust-item{padding:22px 20px;text-align:center;border-left:1px solid var(--line)}
+.trust-item:first-child{border-left:0}
+.trust-item b{font-family:Oswald,sans-serif;font-size:1.5rem;display:block;text-transform:uppercase;letter-spacing:.02em}
+.trust-item span{color:var(--sand60);font-size:.85rem}
+
+/* problem */
+.problem-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.signs{list-style:none;margin:0;padding:0}
+.signs li{display:flex;gap:14px;padding:18px 0;border-bottom:1px solid var(--line);align-items:flex-start}
+.signs li:first-child{padding-top:4px}
+.signs svg{width:24px;height:24px;color:var(--copper);flex:none;margin-top:2px}
+.signs b{display:block;font-size:1.02rem}
+.signs span{color:var(--sand60);font-size:.95rem}
+.problem-card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:30px}
+.problem-card h3{font-size:1.7rem;margin-bottom:12px}
+.problem-card p{color:var(--sand80);margin:0 0 22px}
+
+/* services */
+.services{background:var(--paper);color:var(--ink)}
+.services .sec-head p{color:rgba(26,20,13,.72)}
+.services .arc-rule{border-color:var(--copper2)}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:2px solid rgba(26,20,13,.85)}
+.svc{padding:30px 28px 34px;border-bottom:1px solid rgba(26,20,13,.18)}
+.svc + .svc{border-left:1px solid rgba(26,20,13,.18)}
+.svc svg{width:34px;height:34px;color:var(--copper2);margin-bottom:18px}
+.svc h3{font-size:1.65rem;margin-bottom:10px}
+.svc p{color:rgba(26,20,13,.72);margin:0 0 16px}
+.svc ul{list-style:none;margin:0 0 22px;padding:0}
+.svc li{padding:7px 0;border-top:1px solid rgba(26,20,13,.12);font-weight:600;font-size:.95rem}
+.svc .book-link{background:none;border:0;padding:10px 0;min-height:44px;font-weight:700;color:var(--copper2);text-decoration:underline;text-underline-offset:4px;font-size:1rem}
+
+/* steps */
+.steps-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.step{border-top:1px solid var(--line);padding-top:24px;position:relative}
+.step .num{font-family:Oswald,sans-serif;font-size:3.4rem;color:transparent;-webkit-text-stroke:1.5px var(--copper);line-height:1;display:block;margin-bottom:14px}
+.step h3{font-size:1.4rem;margin-bottom:8px}
+.step p{color:var(--sand80);margin:0}
+
+/* proof */
+.proof{background:var(--night2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.proof-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:center}
+.proof-score{display:flex;align-items:flex-end;gap:18px}
+.proof-score .score{font-family:Oswald,sans-serif;font-size:clamp(5rem,12vw,8rem);line-height:.9;color:var(--copper);font-weight:700}
+.proof-score .stars{font-size:1.4rem}
+.proof-score p{color:var(--sand80);margin:6px 0 0}
+.proof-note{color:var(--sand60);font-size:.92rem;margin-top:18px;max-width:26rem}
+.photos{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.photo-ph{aspect-ratio:4/5;border:1.5px dashed rgba(232,220,200,.35);border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:var(--sand60);text-align:center;padding:14px;font-size:.82rem;font-weight:600}
+.photo-ph svg{width:30px;height:30px;color:var(--copper)}
+
+/* booking */
+.book-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:start}
+.book-side p{color:var(--sand80)}
+.area-box{border:1px solid var(--line);border-radius:var(--radius);padding:24px;margin-top:26px;background:var(--night2)}
+.area-box h3{font-size:1.3rem;margin-bottom:8px}
+.area-box p{margin:0;color:var(--sand80);font-size:.95rem}
+form{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:30px}
+form h3{font-size:1.6rem;margin-bottom:6px}
+form .form-sub{color:var(--sand60);margin:0 0 22px;font-size:.95rem}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}
+.chip{min-height:48px;padding:10px 18px;border-radius:999px;border:1px solid rgba(232,220,200,.35);background:transparent;color:var(--sand);font-weight:600}
+.chip[aria-pressed="true"]{background:var(--copper);border-color:var(--copper);color:var(--ink)}
+.field{margin-bottom:16px}
+.field label{display:block;font-weight:600;margin-bottom:7px;font-size:.95rem}
+.field input,.field select{width:100%;min-height:54px;border-radius:12px;border:1px solid rgba(232,220,200,.3);background:var(--night);color:var(--sand);padding:13px 16px;font:inherit;font-size:1rem}
+.field input::placeholder{color:rgba(232,220,200,.4)}
+.field .err{display:none;color:#f0a35e;font-size:.88rem;margin-top:6px;font-weight:600}
+.field.invalid input{border-color:#f0a35e}
+.field.invalid .err{display:block}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.consent{color:var(--sand60);font-size:.82rem;margin:14px 0 0}
+.ready{display:none;margin-top:22px;border:1px solid var(--copper);border-radius:14px;padding:20px;background:rgba(217,142,74,.08)}
+.ready.show{display:block}
+.ready h4{margin:0 0 6px;font-size:1.05rem}
+.ready p{color:var(--sand80);margin:0 0 16px;font-size:.95rem}
+.ready .row{display:flex;flex-wrap:wrap;gap:10px}
+
+/* faq */
+.faq-list{max-width:820px}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-q{width:100%;background:none;border:0;color:var(--sand);text-align:left;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 2px;min-height:56px;font-weight:700;font-size:1.05rem}
+.faq-q .chev{width:22px;height:22px;color:var(--copper);flex:none;transition:transform .25s}
+.faq-item.open .chev{transform:rotate(180deg)}
+.faq-a{display:none;color:var(--sand80);padding:0 2px 24px;max-width:44rem}
+.faq-item.open .faq-a{display:block}
+.faq-a p{margin:0}
+
+/* final cta */
+.final{background:radial-gradient(800px 420px at 50% 120%,rgba(217,142,74,.3),transparent 65%),var(--night2);border-top:1px solid var(--line);text-align:center}
+.final h2{font-size:clamp(2.4rem,7vw,4.4rem)}
+.final p{color:var(--sand80);margin:18px auto 30px;max-width:32rem}
+.final .hero-ctas{justify-content:center}
+
+/* footer */
+footer{border-top:1px solid var(--line);padding:48px 0 110px;background:var(--night)}
+.foot-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:36px}
+footer h3{font-size:1.15rem;margin-bottom:14px}
+footer p,footer li{color:var(--sand60);font-size:.93rem}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{padding:4px 0}
+footer a{color:var(--sand80)}
+.foot-bottom{margin-top:40px;padding-top:22px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;color:var(--sand60);font-size:.88rem}
+.legal-btn{background:none;border:0;color:var(--sand80);text-decoration:underline;text-underline-offset:3px;padding:10px 0;min-height:44px;font-size:.92rem;font-weight:600}
+
+/* dock */
+.dock{position:fixed;right:16px;bottom:calc(16px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:50;display:none;gap:8px;background:rgba(30,26,20,.95);border:1px solid var(--line);border-radius:999px;padding:8px;box-shadow:0 14px 34px rgba(0,0,0,.5);transition:transform .35s,opacity .35s}
+.dock.hide{transform:translateY(90px);opacity:0;pointer-events:none}
+.dock a{width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--sand);text-decoration:none;border:1px solid rgba(232,220,200,.3)}
+.dock a svg{width:23px;height:23px}
+.dock a.primary{background:var(--copper);color:var(--ink);border-color:var(--copper)}
+
+/* modal */
+.modal-back{position:fixed;inset:0;background:rgba(10,8,5,.78);z-index:80;display:none;align-items:flex-end;justify-content:center;padding:0}
+.modal-back.open{display:flex}
+.modal{background:var(--night2);color:var(--sand);width:100%;max-width:640px;max-height:86vh;overflow:auto;border-radius:20px 20px 0 0;padding:30px 26px calc(30px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+.modal h3{font-size:1.7rem;margin-bottom:14px}
+.modal p,.modal li{color:var(--sand80);font-size:.95rem}
+.modal-close{float:right;background:transparent;border:1px solid var(--line);color:var(--sand);width:44px;height:44px;border-radius:50%;font-size:1.2rem}
+@media(min-width:641px){.modal-back{align-items:center;padding:24px}.modal{border-radius:20px}}
+
+/* reveal: content stays visible and operable at all times */
+.js .reveal{transform:translateY(10px);transition:transform .6s}
+.js .reveal.in{transform:none}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none!important;animation:none!important}
+  .js .reveal{opacity:1;transform:none}
+}
+
+@media(max-width:900px){
+  nav{display:none}
+  .hero-grid,.problem-grid,.proof-grid,.book-grid{grid-template-columns:1fr}
+  .svc-grid,.steps-grid{grid-template-columns:1fr}
+  .svc + .svc{border-left:0}
+  .trust-in{grid-template-columns:1fr 1fr}
+  .trust-item:nth-child(3){border-left:0}
+  .trust-item{border-top:1px solid var(--line)}
+  .trust-item:nth-child(-n+2){border-top:0}
+  .foot-grid{grid-template-columns:1fr}
+  .dock{display:flex}
+  section{padding:54px 0}
+  .hero{padding-top:38px}
+}
+@media(max-width:520px){
+  .header-call .copy-btn{display:none}
+  .header-call .btn{padding:10px 16px;font-size:.95rem}
+  .logo-text span{display:none}
+  .form-row{grid-template-columns:1fr}
+  .photos{grid-template-columns:1fr 1fr 1fr;gap:10px}
+  .photo-ph{font-size:.72rem;padding:10px 6px}
+  form{padding:24px 20px}
+  .hero-ctas .btn{flex:1 1 auto}
+}
+</style>
+</head>
+<body>
+
+<div class="concept" id="conceptBar">
+  <div class="wrap">
+    <p>Concept preview for ROYS Air Conditioning &amp; Heating. Job photos and license number are placeholders pending owner confirmation.</p>
+    <button type="button" id="conceptClose" aria-label="Dismiss concept notice">&times;</button>
+  </div>
+</div>
+
+<header>
+  <div class="wrap header-in">
+    <a class="logo" href="#top" aria-label="ROYS Air Conditioning and Heating, Phoenix">
+      <svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 34a18 18 0 0 1 36 0" fill="none" stroke="#d98e4a" stroke-width="4" stroke-linecap="round"/><path d="M4 40h40" stroke="#e8dcc8" stroke-width="4" stroke-linecap="round"/><circle cx="24" cy="30" r="4" fill="#d98e4a"/></svg>
+      <span class="logo-text"><b>ROYS</b><span>Air Conditioning &amp; Heating</span></span>
+    </a>
+    <nav aria-label="Page sections">
+      <a href="#services">Services</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="header-call">
+      <a class="btn btn-copper" href="tel:+16028070317">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.25a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg>
+        602-807-0317
+      </a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <div class="hero-meta">
+            <span class="rating"><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span> 5.0 &middot; 83 Google reviews</span>
+            <span class="open24"><span class="dot" aria-hidden="true"></span> Open 24 hours</span>
+            <span class="place">Phoenix, Arizona</span>
+          </div>
+          <h1>Phoenix AC down?<br><span class="copper">We&rsquo;re open<br>24 hours.</span></h1>
+          <p class="hero-sub">ROYS Air Conditioning &amp; Heating serves Phoenix homes day and night. Call or text now, or send a booking request and tell us what your system is doing.</p>
+          <div class="hero-ctas">
+            <a class="btn btn-copper" href="tel:+16028070317">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.25a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg>
+              Call 602-807-0317
+            </a>
+            <a class="btn btn-ghost" href="#book">Book service</a>
+            <button type="button" class="copy-btn" data-copy="602-807-0317">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              <span>Copy number</span>
+            </button>
+          </div>
+          <p class="hero-note">Air conditioning &amp; heating service in Phoenix. Find us on Instagram: @roysairconditioning</p>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <svg viewBox="0 0 520 440" role="img" aria-label="Desert night illustration with a copper sun arc over Phoenix rooftops">
+            <rect x="0" y="0" width="520" height="440" rx="24" fill="#1e1a14"/>
+            <circle cx="90" cy="70" r="2.5" fill="#e8dcc8" opacity=".7"/><circle cx="170" cy="44" r="2" fill="#e8dcc8" opacity=".5"/>
+            <circle cx="430" cy="60" r="2.5" fill="#e8dcc8" opacity=".7"/><circle cx="360" cy="110" r="2" fill="#e8dcc8" opacity=".45"/>
+            <circle cx="60" cy="150" r="2" fill="#e8dcc8" opacity=".4"/><circle cx="475" cy="150" r="2" fill="#e8dcc8" opacity=".5"/>
+            <path d="M110 300a150 150 0 0 1 300 0" fill="none" stroke="#d98e4a" stroke-width="10" stroke-linecap="round"/>
+            <path d="M150 300a110 110 0 0 1 220 0" fill="none" stroke="#b96f2e" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+            <circle cx="260" cy="288" r="34" fill="#d98e4a"/>
+            <path d="M0 330 L90 292 L170 322 L260 288 L350 320 L440 294 L520 326 L520 440 L0 440 Z" fill="#241e16"/>
+            <path d="M0 368 L120 338 L240 362 L370 340 L520 366 L520 440 L0 440 Z" fill="#16130f"/>
+            <g fill="#e8dcc8">
+              <rect x="118" y="352" width="10" height="12" rx="1.5" opacity=".9"/>
+              <rect x="238" y="366" width="10" height="12" rx="1.5" opacity=".75"/>
+              <rect x="372" y="356" width="10" height="12" rx="1.5" opacity=".9"/>
+              <rect x="452" y="372" width="10" height="12" rx="1.5" opacity=".65"/>
+            </g>
+            <g stroke="#d98e4a" stroke-width="5" stroke-linecap="round" fill="none">
+              <path d="M64 402v-34"/><path d="M64 384c-12 0-16-7-16-16"/><path d="M64 376c12 0 16-7 16-16"/>
+            </g>
+          </svg>
+          <div class="hero-badge">
+            <span class="big">24H</span>
+            <span><small>Open around the clock</small><small>Phoenix, Arizona</small></span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="trust">
+      <div class="wrap trust-in">
+        <div class="trust-item"><b>5.0 &#9733;</b><span>Google rating</span></div>
+        <div class="trust-item"><b>83</b><span>Google reviews</span></div>
+        <div class="trust-item"><b>24 hours</b><span>Open day &amp; night</span></div>
+        <div class="trust-item"><b>Phoenix</b><span>Arizona service area</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PROBLEM -->
+  <section>
+    <div class="wrap problem-grid">
+      <div class="reveal">
+        <div class="arc-rule" aria-hidden="true"></div>
+        <div class="sec-head" style="margin-bottom:22px">
+          <h2>When the house won&rsquo;t cool down</h2>
+          <p>In Phoenix heat, a struggling system does not get better on its own. If you notice any of these, it is time to call.</p>
+        </div>
+        <ul class="signs">
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M14 4v10.5a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0z"/></svg>
+            <div><b>Warm air from the vents</b><span>The system runs, but the air coming out is not cold.</span></div>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 2v10"/><path d="M18.4 6.6a9 9 0 1 1-12.8 0"/></svg>
+            <div><b>System won&rsquo;t start</b><span>Nothing happens at the thermostat, or it shuts off right away.</span></div>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18"/><path d="M3 6h18"/><path d="M3 18h12"/></svg>
+            <div><b>Rooms that never match</b><span>One end of the house is comfortable, the other never catches up.</span></div>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>
+            <div><b>New noises or smells</b><span>Grinding, buzzing, or a burning smell when the system kicks on.</span></div>
+          </li>
+        </ul>
+      </div>
+      <div class="problem-card reveal">
+        <h3>Not sure what it is?</h3>
+        <p>Describe what the system is doing when you call or text. A few details up front help us understand the problem before anyone comes out: when it started, what changed, and whether the system is running at all.</p>
+        <a class="btn btn-copper" href="sms:+16028070317">Text 602-807-0317</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="arc-rule" aria-hidden="true"></div>
+        <h2>Services</h2>
+        <p>Air conditioning and heating work for Phoenix homes. Pick a service to start a booking request, or call and talk it through.</p>
+      </div>
+      <div class="svc-grid">
+        <article class="svc reveal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 2v20"/><path d="m4 6 16 12"/><path d="m20 6-16 12"/><path d="M12 2l-2.5 3M12 2l2.5 3M12 22l-2.5-3M12 22l2.5-3"/></svg>
+          <h3>AC Repair</h3>
+          <p>Cooling problems diagnosed and repaired so your home gets back to comfortable.</p>
+          <ul>
+            <li>Not cooling / warm air</li>
+            <li>System won&rsquo;t start</li>
+            <li>Unusual noises</li>
+          </ul>
+          <button type="button" class="book-link" data-service="AC repair">Book AC repair &rarr;</button>
+        </article>
+        <article class="svc reveal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22c4.4 0 7-2.8 7-6.5 0-3-1.8-5.2-3.2-7C14.5 6.8 13.5 5 13.5 2c-3 2-4.7 4.6-4.9 7.2-.1 1.2.2 2.4.8 3.4-.9-.5-1.6-1.4-2-2.6C5.9 11.4 5 13.3 5 15.5 5 19.2 7.6 22 12 22z"/></svg>
+          <h3>Heating Service</h3>
+          <p>Heating checks and repairs for the cold desert nights when the furnace or heat pump matters.</p>
+          <ul>
+            <li>No heat / weak heat</li>
+            <li>Heater won&rsquo;t stay on</li>
+            <li>Seasonal heating check</li>
+          </ul>
+          <button type="button" class="book-link" data-service="Heating service">Book heating service &rarr;</button>
+        </article>
+        <article class="svc reveal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4.5 4.5 0 0 0-6 6L3 18v3h3l5.7-5.7a4.5 4.5 0 0 0 6-6L14 13l-3-3 3.7-3.7z"/></svg>
+          <h3>Maintenance &amp; Replacement</h3>
+          <p>Routine maintenance to keep a system ready for summer, and replacement guidance when repair no longer makes sense.</p>
+          <ul>
+            <li>Maintenance visit</li>
+            <li>System replacement</li>
+            <li>Not sure &mdash; help me decide</li>
+          </ul>
+          <button type="button" class="book-link" data-service="Maintenance">Book maintenance &rarr;</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- STEPS -->
+  <section>
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="arc-rule" aria-hidden="true"></div>
+        <h2>How it works</h2>
+      </div>
+      <div class="steps-grid">
+        <div class="step reveal">
+          <span class="num">1</span>
+          <h3>Call or text</h3>
+          <p>Reach ROYS at 602-807-0317, any hour. We are open 24 hours in Phoenix.</p>
+        </div>
+        <div class="step reveal">
+          <span class="num">2</span>
+          <h3>Tell us what&rsquo;s happening</h3>
+          <p>What the system is doing, when it started, and your ZIP code so we can plan the visit.</p>
+        </div>
+        <div class="step reveal">
+          <span class="num">3</span>
+          <h3>Book a time</h3>
+          <p>Pick a time that works for you and get the visit on the schedule.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROOF -->
+  <section class="proof" id="reviews">
+    <div class="wrap proof-grid">
+      <div class="reveal">
+        <div class="arc-rule" aria-hidden="true"></div>
+        <h2 style="font-size:clamp(2rem,5vw,3.2rem);margin-bottom:26px">Rated by Phoenix</h2>
+        <div class="proof-score">
+          <span class="score" id="scoreCount">5.0</span>
+          <div>
+            <span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+            <p><strong>83 Google reviews</strong><br>for ROYS Air Conditioning &amp; Heating</p>
+          </div>
+        </div>
+        <p class="proof-note">That is the full count from Google &mdash; no cherry-picked quotes. Search &ldquo;ROYS Air Conditioning Phoenix&rdquo; on Google to read them.</p>
+      </div>
+      <div class="photos reveal" aria-label="Job photo placeholders">
+        <div class="photo-ph">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>
+          Job photo placeholder
+        </div>
+        <div class="photo-ph">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>
+          Job photo placeholder
+        </div>
+        <div class="photo-ph">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>
+          Job photo placeholder
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKING -->
+  <section id="book">
+    <div class="wrap book-grid">
+      <div class="book-side reveal">
+        <div class="arc-rule" aria-hidden="true"></div>
+        <div class="sec-head" style="margin-bottom:0">
+          <h2>Book service</h2>
+          <p>Choose a service, add your details, and we will prepare a text message to 602-807-0317 for you to send. Nothing is sent until you tap send in your messaging app.</p>
+        </div>
+        <div class="area-box">
+          <h3>Service area: Phoenix, AZ</h3>
+          <p>ROYS serves Phoenix, Arizona. Outside Phoenix? Call 602-807-0317 and ask &mdash; we would rather tell you straight than guess.</p>
+        </div>
+      </div>
+      <form id="bookForm" novalidate class="reveal">
+        <h3>Request a visit</h3>
+        <p class="form-sub">Takes under a minute. Open 24 hours.</p>
+        <div class="chips" role="group" aria-label="Choose a service">
+          <button type="button" class="chip" data-service="AC repair" aria-pressed="true">AC repair</button>
+          <button type="button" class="chip" data-service="Heating service" aria-pressed="false">Heating</button>
+          <button type="button" class="chip" data-service="Maintenance" aria-pressed="false">Maintenance</button>
+          <button type="button" class="chip" data-service="New system" aria-pressed="false">New system</button>
+          <button type="button" class="chip" data-service="Not sure" aria-pressed="false">Not sure</button>
+        </div>
+        <div class="field" id="fName">
+          <label for="name">Your name</label>
+          <input id="name" name="name" type="text" autocomplete="name" placeholder="Full name">
+          <span class="err">Please add your name.</span>
+        </div>
+        <div class="form-row">
+          <div class="field" id="fPhone">
+            <label for="phone">Mobile phone</label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="(602) 555-0100">
+            <span class="err">Please add a valid 10-digit phone number.</span>
+          </div>
+          <div class="field" id="fZip">
+            <label for="zip">ZIP code</label>
+            <input id="zip" name="zip" type="text" autocomplete="postal-code" inputmode="numeric" maxlength="5" placeholder="85001">
+            <span class="err">Please add your 5-digit ZIP code.</span>
+          </div>
+        </div>
+        <div class="field">
+          <label for="when">Preferred time</label>
+          <select id="when" name="when">
+            <option>As soon as possible</option>
+            <option>Today</option>
+            <option>Tomorrow</option>
+            <option>This week</option>
+            <option>Just have a question</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-copper" style="width:100%">Prepare my text message</button>
+        <p class="consent">By preparing this text you agree to be contacted about your request at the number you provide. Message and data rates may apply. Reply STOP to opt out of texts.</p>
+        <div class="ready" id="readyBox" role="status">
+          <h4>Your text is ready &mdash; it has not been sent yet.</h4>
+          <p id="readyText"></p>
+          <div class="row">
+            <a class="btn btn-copper" id="smsLink" href="sms:+16028070317">Open text message</a>
+            <button type="button" class="copy-btn" id="copySummary"><span>Copy request</span></button>
+            <a class="btn btn-ghost" href="tel:+16028070317">Call instead</a>
+          </div>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="arc-rule" aria-hidden="true"></div>
+        <h2>Common questions</h2>
+      </div>
+      <div class="faq-list reveal">
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false">Are you really open 24 hours?
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="faq-a"><p>Yes. ROYS Air Conditioning &amp; Heating is listed as open 24 hours in Phoenix. Call or text 602-807-0317 any time, including nights and weekends.</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false">What area do you serve?
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="faq-a"><p>Phoenix, Arizona. If you are outside Phoenix, call and ask before booking so we can give you a straight answer.</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false">How do I book?
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="faq-a"><p>Call or text 602-807-0317, or use the booking form above. The form prepares a text message with your details &mdash; you review it and tap send in your messaging app.</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false">What should I tell you when I call?
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="faq-a"><p>What the system is doing (warm air, not starting, strange noises), when it started, and your ZIP code. That helps us understand the problem before the visit.</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false">How much will it cost?
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="faq-a"><p>It depends on what the system needs, so we do not quote repair prices sight unseen. Call 602-807-0317 and describe the problem to talk through next steps and pricing.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="final">
+    <div class="wrap reveal">
+      <h2>Hot house?<br>One call, any hour.</h2>
+      <p>ROYS Air Conditioning &amp; Heating &mdash; Phoenix, AZ. Rated 5.0 from 83 Google reviews, open 24 hours.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-copper" href="tel:+16028070317">Call 602-807-0317</a>
+        <a class="btn btn-ghost" href="#book">Book service</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="#top" aria-label="Back to top" style="margin-bottom:16px">
+          <svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 34a18 18 0 0 1 36 0" fill="none" stroke="#d98e4a" stroke-width="4" stroke-linecap="round"/><path d="M4 40h40" stroke="#e8dcc8" stroke-width="4" stroke-linecap="round"/><circle cx="24" cy="30" r="4" fill="#d98e4a"/></svg>
+          <span class="logo-text"><b>ROYS</b><span>Air Conditioning &amp; Heating</span></span>
+        </a>
+        <p>Phoenix, Arizona. Open 24 hours.<br>Instagram: @roysairconditioning</p>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="tel:+16028070317">Call 602-807-0317</a></li>
+          <li><a href="sms:+16028070317">Text 602-807-0317</a></li>
+          <li><button type="button" class="copy-btn" data-copy="602-807-0317" style="margin-top:8px"><span>Copy number</span></button></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Services</h3>
+        <ul>
+          <li>AC repair</li>
+          <li>Heating service</li>
+          <li>Maintenance</li>
+          <li>System replacement</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>&copy; <span id="year">2026</span> ROYS Air Conditioning &amp; Heating, Phoenix, AZ.</span>
+      <span>AZ ROC license #: <em>placeholder &mdash; pending owner confirmation</em></span>
+      <button type="button" class="legal-btn" data-modal="privacyModal">Privacy Policy</button>
+      <button type="button" class="legal-btn" data-modal="termsModal">Terms &amp; Conditions</button>
+    </div>
+  </div>
+</footer>
+
+<!-- mobile dock -->
+<div class="dock" id="dock" aria-label="Quick contact">
+  <a href="tel:+16028070317" class="primary" aria-label="Call ROYS at 602-807-0317">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.25a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg>
+  </a>
+  <a href="sms:+16028070317" aria-label="Text ROYS at 602-807-0317">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+  </a>
+  <a href="#book" aria-label="Book service">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+  </a>
+</div>
+
+<!-- modals -->
+<div class="modal-back" id="privacyModal" role="dialog" aria-modal="true" aria-labelledby="privacyTitle">
+  <div class="modal">
+    <button type="button" class="modal-close" data-close aria-label="Close privacy policy">&times;</button>
+    <h3 id="privacyTitle">Privacy Policy</h3>
+    <p>This concept website does not run a booking server. The booking form prepares a text message on your own device; your details are only shared if you choose to send that text to 602-807-0317.</p>
+    <p>If you call or text ROYS Air Conditioning &amp; Heating, the information you provide (such as your name, phone number, ZIP code, and service request) is used to respond to your request and schedule service.</p>
+    <p>This page loads fonts from Google Fonts, which may receive standard technical information such as your IP address when the fonts load. No advertising trackers are included in this concept.</p>
+    <p>To ask about information you have shared by phone or text, contact ROYS at 602-807-0317.</p>
+  </div>
+</div>
+<div class="modal-back" id="termsModal" role="dialog" aria-modal="true" aria-labelledby="termsTitle">
+  <div class="modal">
+    <button type="button" class="modal-close" data-close aria-label="Close terms and conditions">&times;</button>
+    <h3 id="termsTitle">Terms &amp; Conditions</h3>
+    <p>Submitting the booking form on this page prepares a text message for you to review and send. A request is not confirmed until ROYS Air Conditioning &amp; Heating replies and a visit time is agreed.</p>
+    <p>Pricing depends on the work required and is discussed before work begins. No prices, offers, or guarantees are stated on this concept page.</p>
+    <p>By texting 602-807-0317 you agree to be contacted about your request. Message and data rates may apply. Reply STOP to opt out of text messages.</p>
+    <p>Service area shown on this page is Phoenix, Arizona. Availability outside Phoenix is confirmed by phone only.</p>
+  </div>
+</div>
+
+<script>
+document.documentElement.classList.add('js');
+var PHONE = '6028070317';
+var selectedService = 'AC repair';
+var summaryText = '';
+
+/* concept bar */
+document.getElementById('conceptClose').addEventListener('click', function(){
+  document.getElementById('conceptBar').hidden = true;
+});
+document.getElementById('year').textContent = new Date().getFullYear();
+
+/* copy buttons */
+function wireCopy(btn, getText){
+  btn.addEventListener('click', function(){
+    var label = btn.querySelector('span');
+    var original = label ? label.textContent : '';
+    function done(ok){
+      if(label){ label.textContent = ok ? 'Copied' : 'Copy failed'; }
+      setTimeout(function(){ if(label) label.textContent = original; }, 1800);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(getText()).then(function(){done(true);}, function(){done(false);});
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = getText(); document.body.appendChild(ta); ta.select();
+      var ok = false;
+      try{ ok = document.execCommand('copy'); }catch(e){}
+      document.body.removeChild(ta); done(ok);
+    }
+  });
+}
+document.querySelectorAll('[data-copy]').forEach(function(btn){
+  wireCopy(btn, function(){ return btn.getAttribute('data-copy'); });
+});
+wireCopy(document.getElementById('copySummary'), function(){ return summaryText; });
+
+/* service chips + preselect from service cards */
+var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+function selectService(name){
+  selectedService = name;
+  chips.forEach(function(c){ c.setAttribute('aria-pressed', c.getAttribute('data-service') === name ? 'true' : 'false'); });
+}
+chips.forEach(function(c){
+  c.addEventListener('click', function(){ selectService(c.getAttribute('data-service')); });
+});
+document.querySelectorAll('.book-link').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    selectService(btn.getAttribute('data-service'));
+    document.getElementById('book').scrollIntoView({behavior:'smooth'});
+  });
+});
+
+/* booking form */
+function setInvalid(id, bad){
+  document.getElementById(id).classList.toggle('invalid', bad);
+  return !bad;
+}
+document.getElementById('bookForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  var name = document.getElementById('name').value.trim();
+  var phoneRaw = document.getElementById('phone').value.replace(/\D/g,'');
+  if(phoneRaw.length === 11 && phoneRaw.charAt(0) === '1') phoneRaw = phoneRaw.slice(1);
+  var zip = document.getElementById('zip').value.trim();
+  var when = document.getElementById('when').value;
+  var ok = true;
+  ok = setInvalid('fName', name.length < 2) && ok;
+  ok = setInvalid('fPhone', phoneRaw.length !== 10) && ok;
+  ok = setInvalid('fZip', !/^\d{5}$/.test(zip)) && ok;
+  var ready = document.getElementById('readyBox');
+  if(!ok){
+    ready.classList.remove('show');
+    var firstBad = document.querySelector('.field.invalid input');
+    if(firstBad) firstBad.focus();
+    return;
+  }
+  summaryText = 'Hi ROYS, this is ' + name + '. I need ' + selectedService.toLowerCase() +
+    ' in Phoenix (ZIP ' + zip + '). Preferred time: ' + when.toLowerCase() +
+    '. My number is ' + phoneRaw + '.';
+  document.getElementById('readyText').textContent = summaryText;
+  document.getElementById('smsLink').href = 'sms:+' + '1' + PHONE + '?&body=' + encodeURIComponent(summaryText);
+  ready.classList.add('show');
+  ready.scrollIntoView({behavior:'smooth', block:'nearest'});
+});
+['name','phone','zip'].forEach(function(id){
+  document.getElementById(id).addEventListener('input', function(){
+    this.closest('.field').classList.remove('invalid');
+  });
+});
+
+/* FAQ */
+document.querySelectorAll('.faq-q').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    var item = btn.parentElement;
+    var open = item.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+});
+
+/* modals */
+var dock = document.getElementById('dock');
+document.querySelectorAll('[data-modal]').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    document.getElementById(btn.getAttribute('data-modal')).classList.add('open');
+    dock.classList.add('hide');
+  });
+});
+document.querySelectorAll('.modal-back').forEach(function(back){
+  back.addEventListener('click', function(e){
+    if(e.target === back || e.target.hasAttribute('data-close')){
+      back.classList.remove('open');
+      dock.classList.remove('hide');
+    }
+  });
+});
+document.addEventListener('keydown', function(e){
+  if(e.key === 'Escape'){
+    document.querySelectorAll('.modal-back.open').forEach(function(m){ m.classList.remove('open'); });
+    dock.classList.remove('hide');
+  }
+});
+
+/* dock: show after hero, hide while typing */
+function dockOnScroll(){
+  if(window.scrollY > 420) dock.classList.add('show'); else dock.classList.remove('show');
+}
+window.addEventListener('scroll', dockOnScroll, {passive:true});
+dockOnScroll();
+document.querySelectorAll('input, select, textarea').forEach(function(el){
+  el.addEventListener('focus', function(){ dock.classList.add('hide'); });
+  el.addEventListener('blur', function(){ dock.classList.remove('hide'); });
+});
+
+/* reveal + count-up */
+var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+if('IntersectionObserver' in window && !reduced){
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+    });
+  }, {threshold:.12});
+  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+} else {
+  document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
+}
+var scoreEl = document.getElementById('scoreCount');
+if('IntersectionObserver' in window && !reduced){
+  var so = new IntersectionObserver(function(entries){
+    if(entries[0].isIntersecting){
+      so.disconnect();
+      var start = null;
+      function tick(ts){
+        if(!start) start = ts;
+        var p = Math.min((ts - start) / 900, 1);
+        scoreEl.textContent = (5.0 * p).toFixed(1);
+        if(p < 1) requestAnimationFrame(tick); else scoreEl.textContent = '5.0';
+      }
+      requestAnimationFrame(tick);
+    }
+  }, {threshold:.4});
+  so.observe(scoreEl);
+}
+</script>
+</body>
+</html>
